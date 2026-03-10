@@ -1,0 +1,41 @@
+Temperature,Humidity,Moisture,Soil_Type,Crop_Type,Nitrogen,Phosphorous,Potassium,Fertilizer_Name
+26,65,45,Loamy,Wheat,90,40,30,Urea
+30,70,60,Clay,Rice,80,50,40,NPK 20-20
+22,55,35,Sandy,Maize,60,30,20,Compost
+28,75,70,Black,Sugarcane,85,55,45,DAP
+24,60,40,Red,Cotton,70,35,25,Urea
+32,80,75,Loamy,Rice,88,60,50,NPK 10-26-26
+20,50,30,Sandy,Barley,55,25,20,Compost
+27,68,50,Clay,Pulses,65,35,30,NPK 20-20
+29,72,65,Black,Maize,78,45,40,NPK 10-26-26
+23,58,38,Red,Wheat,68,32,25,Urea
+31,78,72,Loamy,Sugarcane,90,55,48,DAP
+21,52,34,Sandy,Cotton,58,28,22,Compost
+25,63,42,Clay,Rice,75,40,35,NPK 20-20
+29,70,66,Black,Wheat,82,45,38,NPK 10-26-26
+26,67,48,Red,Pulses,70,36,28,Urea
+33,82,78,Loamy,Maize,92,60,55,NPK 20-20
+19,48,28,Sandy,Barley,52,22,18,Compost
+24,62,44,Clay,Cotton,72,38,30,Urea
+30,76,68,Black,Rice,85,52,45,DAP
+22,57,37,Red,Sugarcane,66,34,27,NPK 10-26-26
+28,73,63,Loamy,Wheat,80,44,36,NPK 20-20
+20,49,29,Sandy,Pulses,54,24,19,Compost
+27,69,53,Clay,Maize,74,39,32,NPK 10-26-26
+29,74,67,Black,Barley,81,46,39,NPK 20-20
+23,59,39,Red,Rice,69,33,26,Urea
+31,79,73,Loamy,Cotton,89,56,49,DAP
+21,53,33,Sandy,Wheat,57,27,21,Compost
+25,64,46,Clay,Sugarcane,76,41,34,NPK 20-20
+30,77,69,Black,Pulses,83,47,40,NPK 10-26-26
+24,61,41,Red,Maize,71,37,29,Urea
+32,81,76,Loamy,Barley,91,58,52,NPK 20-20
+19,47,27,Sandy,Rice,51,21,17,Compost
+26,66,49,Clay,Wheat,73,39,31,Urea
+29,71,64,Black,Sugarcane,79,44,37,DAP
+22,56,36,Red,Cotton,67,31,24,Urea
+28,72,62,Loamy,Pulses,77,42,35,NPK 20-20
+20,51,31,Sandy,Maize,56,26,20,Compost
+27,68,54,Clay,Barley,75,40,33,NPK 10-26-26
+30,75,70,Black,Rice,84,50,43,DAP
+23,60,40,Red,Wheat,70,34,27,Urea
